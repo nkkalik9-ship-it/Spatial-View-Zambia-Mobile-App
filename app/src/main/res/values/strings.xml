@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpatialView Zambia</string>
+    <string name="tagline">Explore Zambia Before You Arrive</string>
+    <string name="search_placeholder">Search lodges, houses, farms…</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_saved">Saved</string>
+    <string name="start_360_tour">Start 360° Tour</string>
+    <string name="tour_unavailable">360° Tour Unavailable</string>
+    <string name="enquire_now">Enquire Now</string>
+    <string name="retry">Retry</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "SpatialView Zambia",
+  "description": "Native Android app for exploring 360° virtual tours of lodges, properties, farms, venues, schools, and commercial spaces across Zambia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
